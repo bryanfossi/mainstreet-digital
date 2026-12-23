@@ -1,11 +1,11 @@
 /* ============================================================
    MAIN STREET DIGITAL — styles.css
    Shared styles across all 7 pages.
-   Mobile-first. No external dependencies except Google Fonts.
+   Mobile-first. No external dependencies (fonts are self-hosted).
    ============================================================ */
 
-/* Inter font is loaded via <link> in each HTML file's <head>
-   (faster than @import — non-blocking, parallel with this stylesheet) */
+/* Inter font is self-hosted: fonts.css (linked in each HTML file's <head>)
+   loads the files in /fonts, so no visitor data goes to Google. */
 
 /* ─── CSS Custom Properties ─────────────────────────────────── */
 :root {
