@@ -22,11 +22,10 @@ body {
 .sign { background: var(--navy); padding: 28px 24px 24px; text-align: center; }
 .sign img { width: min(260px, 66vw); height: auto; display: inline-block; vertical-align: top; }
 
-/* Shop awning: gold and white stripes with a scalloped edge */
+/* Shop awning: gold and cream stripes with a scalloped edge */
 .awning {
   height: calc(var(--stripe) * 1.3);
-  background: repeating-linear-gradient(90deg, var(--gold) 0 var(--stripe), #fff var(--stripe) calc(var(--stripe) * 2));
-  background-position: center top;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 var(--stripe), #EBE4D4 var(--stripe) calc(var(--stripe) * 2));
   --scallop: radial-gradient(circle at 50% 0, #000 calc(var(--stripe) / 2), transparent calc(var(--stripe) / 2 + 0.5px));
   -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(var(--stripe) * 0.8) no-repeat, var(--scallop) left calc(var(--stripe) * 0.8) / var(--stripe) calc(var(--stripe) / 2) repeat-x;
   mask: linear-gradient(#000 0 0) top / 100% calc(var(--stripe) * 0.8) no-repeat, var(--scallop) left calc(var(--stripe) * 0.8) / var(--stripe) calc(var(--stripe) / 2) repeat-x;
@@ -39,7 +38,6 @@ h1 { font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.1; letter-spacing: -0.
 .call {
   display: inline-block; margin-top: 32px; padding: 18px 32px; border-radius: 999px;
   background: var(--blue); color: #fff; font-size: 1.25rem; font-weight: 700; text-decoration: none;
-  font-variant-numeric: tabular-nums;
 }
 .call:hover { background: var(--blue-deep); }
 a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
