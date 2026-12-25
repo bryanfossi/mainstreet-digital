@@ -1,0 +1,55 @@
+/* Closing page for Main Street Digital Services. One stylesheet, no scripts. */
+:root {
+  --navy: #0A1628;
+  --blue: #1B4F8A;
+  --blue-deep: #143E6E;
+  --gold: #C6A96B;
+  --paper: #FAFAF8;
+  --text: #1A1A1A;
+  --muted: #55534E;
+  --line: #DDD8CE;
+  --stripe: clamp(28px, 5vw, 48px);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--paper);
+}
+.sign { background: var(--navy); padding: 28px 24px 24px; text-align: center; }
+.sign img { width: min(260px, 66vw); height: auto; display: inline-block; vertical-align: top; }
+
+/* Shop awning: gold and white stripes with a scalloped edge */
+.awning {
+  height: calc(var(--stripe) * 1.3);
+  background: repeating-linear-gradient(90deg, var(--gold) 0 var(--stripe), #fff var(--stripe) calc(var(--stripe) * 2));
+  background-position: center top;
+  --scallop: radial-gradient(circle at 50% 0, #000 calc(var(--stripe) / 2), transparent calc(var(--stripe) / 2 + 0.5px));
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(var(--stripe) * 0.8) no-repeat, var(--scallop) left calc(var(--stripe) * 0.8) / var(--stripe) calc(var(--stripe) / 2) repeat-x;
+  mask: linear-gradient(#000 0 0) top / 100% calc(var(--stripe) * 0.8) no-repeat, var(--scallop) left calc(var(--stripe) * 0.8) / var(--stripe) calc(var(--stripe) / 2) repeat-x;
+  background-position: left top;
+}
+
+.page { max-width: 720px; margin: 0 auto; padding: clamp(32px, 7vw, 72px) 24px 72px; }
+h1 { font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800; color: var(--navy); text-wrap: balance; }
+.lead { margin-top: 20px; font-size: clamp(1.125rem, 3.4vw, 1.3125rem); line-height: 1.55; max-width: 34em; }
+.call {
+  display: inline-block; margin-top: 32px; padding: 18px 32px; border-radius: 999px;
+  background: var(--blue); color: #fff; font-size: 1.25rem; font-weight: 700; text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.call:hover { background: var(--blue-deep); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.notes { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); display: grid; gap: 28px; }
+h2 { font-size: 1.125rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.notes p { color: var(--muted); }
+.from { margin-top: 40px; display: flex; align-items: center; gap: 16px; }
+.from img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 12%; }
+.back { margin-top: 24px; }
+.back a { color: var(--blue); }
+
+@media (max-width: 480px) { .call { display: block; text-align: center; padding: 18px 16px; } }
+@media (min-width: 720px) { .notes { grid-template-columns: 1fr 1fr; gap: 40px; } }
